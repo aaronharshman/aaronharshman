@@ -4,5 +4,3 @@ I build small tools for the everyday work of running a law firm, like tracking t
 
 Nothing here is legal advice, and please don't send me confidential information through GitHub.
 
-
-
